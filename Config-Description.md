@@ -94,10 +94,3 @@ Get your Discord channel Webhook URL first.
 |  ToEmailAddress  | string | Empty as in `""` | Receiver's mail address.                          |
 |   AuthAccount    | string | Empty as in `""` | SMTP authentication account.                      |
 |   AuthPassword   | string | Empty as in `""` | SMTP authentication password.                     |
-
-## Other
-
-|        Name         | Type |   Default   | Description                                                  |
-| :-----------------: | :--: | :---------: | ------------------------------------------------------------ |
-|   EnableHeadless    | bool |   `true`    | Enable/Disable playwright headless mode.                     |
-| TimeOutMilliSecond  | int  | `30000`(ms) | Set playwright browser page timeout second.<br />Useful when Cloudflare raises challenge difficulty. |
