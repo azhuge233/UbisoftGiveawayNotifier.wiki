@@ -94,3 +94,11 @@ Get your Discord channel Webhook URL first.
 |  ToEmailAddress  | string | Empty as in `""` | Receiver's mail address.                          |
 |   AuthAccount    | string | Empty as in `""` | SMTP authentication account.                      |
 |   AuthPassword   | string | Empty as in `""` | SMTP authentication password.                     |
+
+## MeoW (HarmonyOS)
+
+|    Name     |  Type  |       Default       | Description                                                  |
+| :---------: | :----: | :-----------------: | ------------------------------------------------------------ |
+| EnableMeow  |  bool  |       `false`       | Enable/Disable MeoW notification.                            |
+| MeowAddress | string | https://api.chuckfang.com | MeoW server address.<br />Do **NOT** add additional slash(`/`) at the end of the string. |
+|  MeowNickname  | string |    Empty as in `""`    | MeoW device nickname.                                           |
