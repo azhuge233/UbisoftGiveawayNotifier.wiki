@@ -29,7 +29,7 @@ NapCat's built-in HTTP server, check [NapCat's config wiki](https://napneko.gith
 |   Name    |  Type  |    Default    | Description                                                  |
 | :-------: | :----: | :-----------: | ------------------------------------------------------------ |
 | EnableQQHttp |  bool  |    `false`    | Enable/Disable QQ HTTP notification.                              |
-| QQHttpAddress | string |   127.0.0.1   | NapCat's HTTP server address.<br />Do **NOT** add additional `http://` at the head of the string.<br /> Program will use http protocol by default. |
+| QQHttpAddress | string |   127.0.0.1   | NapCat's HTTP server address.<br />Do **NOT** add additional `http://` at the head of the string.<br /> Program uses http protocol by default. |
 |  QQHttpPort  |  int   |     3000      | NapCat's HTTP server listening port.  |
 |  QQHttpToken |  string  |     Empty as in `""`      | NapCat's HTTP server access token (keep it empty if not set).  |
 |  ToQQID   | string | Empty as in `""` | Receiver's QQ ID.  |
