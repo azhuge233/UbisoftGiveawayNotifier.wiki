@@ -103,3 +103,10 @@ Get your Discord channel Webhook URL first.
 | EnableMeow  |  bool  |       `false`       | Enable/Disable MeoW notification.                            |
 | MeowAddress | string | https://api.chuckfang.com | MeoW server address.<br />Do **NOT** add additional slash(`/`) at the end of the string. |
 |  MeowNickname  | string |    Empty as in `""`    | MeoW device nickname.                                           |
+
+## Playwright related
+
+|      Name      |  Type  |    Default    | Description                           |
+| :------------: | :----: | :-----------: | ------------------------------------- |
+| EnableHeadless |  bool  |    `true`     | Set playwright headless mode. |
+| TimeOutMilliSecond | int | `30000` | Playwright network timeout (in millisecond).  |
